@@ -1,0 +1,11 @@
+.winner {
+    background-color: green;
+    border: 3px solid black;
+}
+
+button {
+    padding: 3px;
+    border-radius: 5px;
+    color: white;
+    background-color: cadetblue;
+}
